@@ -1,0 +1,23 @@
+/*
+    See the JupyterLab Developer Guide for useful CSS Patterns:
+
+    https://jupyterlab.readthedocs.io/en/stable/developer/css.html
+*/
+
+/* .k-grid-md td, 
+.k-grid-md .k-table-td {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  max-height: 1.2em !important;
+} */
+
+@import '@progress/kendo-theme-default/dist/all.css';
+
+.hightlight-cell {
+  background-color: #fb9d97 !important;
+}
+
+
+
+

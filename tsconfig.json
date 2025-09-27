@@ -1,0 +1,48 @@
+// {
+//   "compilerOptions": {
+//     "allowSyntheticDefaultImports": true,
+//     "composite": true,
+//     "declaration": true,
+//     "esModuleInterop": true,
+//     "incremental": true,
+//     "jsx": "react",
+//     "module": "esnext",
+//     "moduleResolution": "node",
+//     "noEmitOnError": true,
+//     "noImplicitAny": true,
+//     "noUnusedLocals": true,
+//     "preserveWatchOutput": true,
+//     "resolveJsonModule": true,
+//     "outDir": "lib",
+//     "rootDir": "src",
+//     "strict": true,
+//     "strictNullChecks": true,
+//     "target": "ES2018",
+//     "types": ["jest"]
+//   },
+//   "include": ["src/*"]
+// }
+
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "composite": true,
+    "declaration": true,
+    "esModuleInterop": true,
+    "incremental": true,
+    "jsx": "react",
+    "lib": ["ES2020", "DOM"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noEmitOnError": true,
+    "noUnusedLocals": false,
+    "resolveJsonModule": true,
+    "outDir": "lib",
+    "rootDir": "src",
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2018",
+    "types": ["jest"]
+  },
+  "include": ["src/**/*", "src/**/*.json"]
+}
